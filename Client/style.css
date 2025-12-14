@@ -1,0 +1,49 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.margin {
+  margin-right: 18px;
+}
+
+.qr-input {
+  width: 200px;
+}
+
+#qr-result img {
+  margin-top: 20px;
+  border: 1px solid #000;
+}
+
+button {
+  padding: 10px 12px;
+  text-transform: uppercase;
+  border-radius: 5px;
+  background-color: black;
+  color: white;
+  margin-top: 5px;
+}
+
+h1 {
+  text-decoration: underline;
+}
+
+#qr-form {
+    max-width: 400px;      /* control form width */
+    margin: 0 auto;        /* center horizontally */
+}
+
+button.content {
+  grid-column: 1 / -1;
+  justify-self: center;
+}

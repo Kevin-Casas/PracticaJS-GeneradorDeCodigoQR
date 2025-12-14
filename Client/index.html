@@ -1,0 +1,31 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>QR Code Generator</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+	<h1 text>Generador de codigo QR</h1>
+	<form id="qr-form">
+		<div class="content">
+			<label for="qr-id" class="margin">ID:</label>
+			<input type="text" id="qr-id" class="qr-input" placeholder="Ingrese ID">
+		</div>
+		<div class="content">
+			<label for="qr-price">Precio:</label>
+			<input type="text" id="qr-price" class="qr-input" placeholder="Ingrese precio">
+		</div>
+		<button type="submit" class="content">Generar codigo QR</button>
+	</form>
+	<div id="qr-result">
+	</div>
+	<script src="script.js"></script>
+</body>
+
+</html>
